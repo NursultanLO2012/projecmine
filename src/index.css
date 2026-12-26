@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Rubik", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-canvas: #0d1110;
+  --color-surface: #141a18;
+  --color-surface-raised: #1a221f;
+  --color-line: #26302c;
+  --color-accent: #22a96b;
+  --color-accent-hover: #29c27b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0d1110;
+    color: #f1f5f3;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #22a96b;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1110;
+}
+::-webkit-scrollbar-thumb {
+  background: #26302c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #36453f;
+}

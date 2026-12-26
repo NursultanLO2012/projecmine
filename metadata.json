@@ -1,0 +1,6 @@
+{
+  "name": "БедрокХаб — Версии и моды Minecraft Bedrock",
+  "description": "Каталог версий Minecraft Bedrock для Android и Windows ПК с проверкой совместимости и скачиванием модов, аддонов и шейдеров в форматах .mcaddon и .mcpack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
